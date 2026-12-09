@@ -25,8 +25,8 @@ def main():
     
     methods = [
         ('7-day Sham\n(Dist to Atlas)', f'{base_dir}/conn_np/{args.cmap}/var_7d_shm_nonparametric_conn.nii.gz'),
-        ('28-day Sham\n(Dist to Atlas)', f'{base_dir}/conn_np/{args.cmap}/var_28d_shm_nonparametric_conn.nii.gz'),
         ('7-day TBI\n(Dist to Atlas)', f'{base_dir}/conn_np/{args.cmap}/var_7d_inj_nonparametric_conn.nii.gz'),
+        ('28-day Sham\n(Dist to Atlas)', f'{base_dir}/conn_np/{args.cmap}/var_28d_shm_nonparametric_conn.nii.gz'),
         ('28-day TBI\n(Dist to Atlas)', f'{base_dir}/conn_np/{args.cmap}/var_28d_inj_nonparametric_conn.nii.gz')
     ]
 

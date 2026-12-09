@@ -120,8 +120,8 @@ def main():
     fS1_dir = os.path.join(base_dir, "conn_np", args.cmap)
     fS1_panels = [
         (os.path.join(fS1_dir, "var_7d_shm_nonparametric_conn.nii.gz"), "FigS1A.png"),
-        (os.path.join(fS1_dir, "var_28d_shm_nonparametric_conn.nii.gz"), "FigS1B.png"),
-        (os.path.join(fS1_dir, "var_7d_inj_nonparametric_conn.nii.gz"), "FigS1C.png"),
+        (os.path.join(fS1_dir, "var_7d_inj_nonparametric_conn.nii.gz"), "FigS1B.png"),
+        (os.path.join(fS1_dir, "var_28d_shm_nonparametric_conn.nii.gz"), "FigS1C.png"),
         (os.path.join(fS1_dir, "var_28d_inj_nonparametric_conn.nii.gz"), "FigS1D.png"),
     ]
     for path, out in fS1_panels:
