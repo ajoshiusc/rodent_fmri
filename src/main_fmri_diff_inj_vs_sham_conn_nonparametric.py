@@ -68,11 +68,9 @@ def get_roiwise_fmri(fmri, labels, label_ids):
 
 def get_fmri_diff_tpts(dir_7d, dir_28d):
     flist = glob(dir_7d + "/at*.nii.gz")
-    label_ids = np.arange(83, dtype=np.int16)
+    label_ids = np.arange(1, 84, dtype=np.int16)
     num_time = 450
 
-    # remove WM label from connectivity analysis
-    label_ids = np.setdiff1d(label_ids, 0)
     num_rois = label_ids.shape[0]
     num_sub = len(flist)
 

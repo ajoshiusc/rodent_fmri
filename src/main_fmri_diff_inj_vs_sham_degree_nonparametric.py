@@ -68,11 +68,9 @@ def get_roiwise_fmri(fmri, labels, label_ids):
 
 def get_fmri_diff_tpts(dir_7d, dir_28d):
     flist = glob(dir_7d + "/at*.nii.gz")
-    label_ids = np.arange(83, dtype=np.int16)
+    label_ids = np.arange(1, 84, dtype=np.int16)
     num_time = 450
 
-    # remove WM label from connectivity analysis
-    label_ids = np.setdiff1d(label_ids, 0)
     num_rois = label_ids.shape[0]
     num_sub = len(flist)
 
@@ -694,7 +692,7 @@ if __name__ == "__main__":
     fieldnames = ["ROI ID", "pval_affected",
                   "pval_get_better", "pval_get_worse"]
 
-    roiIDs = np.arange(1, 83)
+    roiIDs = np.arange(1, num_rois + 1)
     with open(f'{dstdir}/rois_affected_rois_get_better_rois_get_worse_pvalues_degree_nonparametric.csv', 'w', encoding='utf-8', newline='') as outcsv:
         writer = csv.DictWriter(outcsv, fieldnames=fieldnames)
         writer.writeheader()
